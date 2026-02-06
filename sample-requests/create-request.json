@@ -1,0 +1,88 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "action": "",
+    "did": 1,
+    "key": "",
+    "msgId": "20170310130900|en_IN",
+    "requesterId": "",
+    "ts": 1513579888683,
+    "ver": ".01",
+    "authToken": "c04e92af-a354-4628-995b-d53076111a16",
+    "userInfo": {
+      "id": 24226,
+      "uuid": "f676b1a9-cb5e-43ef-a899-897e439b7328",
+      "userName": "HRUTHVIK",
+      "name": "HRUTHVIK User",
+      "mobileNumber": "9876543210",
+      "emailId": "test@example.com",
+      "roles": [
+        {
+          "id": 1,
+          "name": "CITIZEN",
+          "code": "CITIZEN",
+          "tenantId": "dev"
+        }
+      ],
+      "tenantId": "dev",
+      "type": "CITIZEN",
+      "active": true
+    }
+  },
+  "BirthRegistrationApplications": [
+    {
+      "tenantId": "dev",
+      "babyFirstName": "Jitesh",
+      "babyLastName": "Kapoor",
+      "placeOfBirth": "HBD Hospital, Hyderabad",
+      "timeOfBirth": 1200,
+      "doctorName": "Dr. Ravi",
+      "hospitalName": "HBD Hospital",
+      "father": {
+        "userName": "father_user",
+        "name": "Ravi Krishna",
+        "mobileNumber": "9876543210",
+        "emailId": "father@example.com",
+        "tenantId": "dev",
+        "type": "CITIZEN",
+        "roles": [
+          {
+            "id": 1,
+            "name": "CITIZEN",
+            "code": "CITIZEN",
+            "tenantId": "dev"
+          }
+        ]
+      },
+      "mother": {
+        "userName": "mother_user",
+        "name": "Kavitha Rani",
+        "mobileNumber": "9876543211",
+        "emailId": "mother@example.com",
+        "tenantId": "dev",
+        "type": "CITIZEN",
+        "roles": [
+          {
+            "id": 1,
+            "name": "CITIZEN",
+            "code": "CITIZEN",
+            "tenantId": "dev"
+          }
+        ]
+      },
+      "address": {
+        "tenantId": "dev",
+        "applicantAddress": {
+          "tenantId": "dev",
+          "address": "JJP Side 2 Street",
+          "city": "Hyderabad",
+          "pinCode": "500930"
+        }
+      },
+      "workflow": {
+        "action": "APPLY",
+        "comments": "Applying for birth registration of newborn"
+      }
+    }
+  ]
+}

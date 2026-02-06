@@ -1,0 +1,40 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "action": "",
+    "did": 1,
+    "key": "",
+    "msgId": "20170310130900|en_IN",
+    "requesterId": "",
+    "ts": 1513579888683,
+    "ver": ".01",
+    "authToken": "c04e92af-a354-4628-995b-d53076111a16",
+    "userInfo": {
+      "id": 24226,
+      "uuid": "f676b1a9-cb5e-43ef-a899-897e439b7328",
+      "userName": "HRUTHVIK",
+      "name": "HRUTHVIK User",
+      "mobileNumber": "9876543212",
+      "roles": [
+        {
+          "id": 2,
+          "name": "EMPLOYEE",
+          "code": "EMPLOYEE",
+          "tenantId": "dev"
+        }
+      ],
+      "tenantId": "dev",
+      "type": "EMPLOYEE"
+    }
+  },
+  "BirthRegistrationApplications": [
+    {
+      "tenantId": "dev",
+      "applicationNumber": "PB-BTR-2026-02-05-001805",
+      "workflow": {
+        "action": "APPROVE",
+        "comments": "Application approved after verification"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "RequestInfo": {
+    "apiId": "Rainmaker",
+    "action": "",
+    "did": 1,
+    "key": "",
+    "msgId": "20170310130900|en_IN",
+    "requesterId": "",
+    "ts": 1513579888683,
+    "ver": ".01",
+    "authToken": "c04e92af-a354-4628-995b-d53076111a16",
+    "userInfo": {
+      "id": 24226,
+      "uuid": "f676b1a9-cb5e-43ef-a899-897e439b7328",
+      "userName": "HRUTHVIK",
+      "name": "HRUTHVIK User",
+      "mobileNumber": "9876543210",
+      "roles": [
+        {
+          "id": 3,
+          "name": "CITIZEN",
+          "code": "CITIZEN",
+          "tenantId": "dev"
+        }
+      ],
+      "tenantId": "dev",
+      "type": "CITIZEN",
+      "active": true
+    }
+  },
+  "BirthRegistrationApplications": [
+    {
+      "tenantId": "dev",
+      "applicationNumber": "BTR-2026-000001",
+      "workflow": {
+        "action": "PAY",
+        "comments": "Payment completed for birth registration"
+      }
+    }
+  ]
+}
